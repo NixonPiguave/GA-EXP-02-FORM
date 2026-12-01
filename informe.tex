@@ -37,10 +37,10 @@
 \newcommand{\Dcuatro}{2}
 \newcommand{\Dcinco}{2}
 \newcommand{\Dseis}{3}
-\hypersetup{pdftitle={Coevaluación GGHL - Primer avance},pdfauthor={Nixon Antonio Piguave Montaño}}
+\hypersetup{pdftitle={Coevaluación GGHL y LMRT},pdfauthor={Nixon Antonio Piguave Montaño}}
 \begin{document}
 {\LARGE\bfseries\color{tinta} Coevaluación de exposiciones}\par
-{\large Primer avance · SPA 2026--2027}\par
+{\large Sesión del 26 de noviembre de 2026 · SPA 2026--2027}\par
 \section*{Equipo GGHL: T7 -- Computación paralela}
 \begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
 Evaluador & \Evaluador \\
@@ -61,7 +61,7 @@ Horario y duración & \HoraInicio{} a \HoraFin{} (\Duracion) \\
 \textbf{Bibliografía.} El equipo presentó siete referencias con DOI y URL.
 
 \bloque{2. Evidencia disponible}
-Las observaciones sobre Giraldo, García Roger y Lombeida proceden de la captura de apuntes incluida en \texttt{hojas\_campo/}. La observación sobre la bibliografía recoge la confirmación complementaria del evaluador sobre la bibliografía. No se registraron números de diapositiva, minutos exactos ni preguntas y respuestas.
+Las observaciones sobre Giraldo, García Roger y Lombeida corresponden a mis apuntes, cuya captura conservo en \texttt{hojas\_campo/}. También observé la bibliografía presentada. No anoté números de diapositiva, minutos exactos ni preguntas y respuestas.
 
 El soporte conservado es un apunte digital. Las valoraciones siguientes se basan en ese registro, en la observación complementaria sobre las referencias y en el horario de la sesión.
 
@@ -104,9 +104,80 @@ La nota sugerida expresa el alcance de la evidencia registrada y constituye un i
 \textbf{Fortaleza.} La exposición vinculó las explicaciones con proyectos concretos: RTV en Java, disponibilidad de laboratorios y una simulación de recuperación en Python. Conviene mantener esa conexión entre explicación y práctica en futuras exposiciones.
 
 \textbf{Mejora accionable.} Para hacer verificable la comparación mostrada por Giraldo, presentar una tabla con la misma cantidad de vehículos para ambos procesamientos, los tiempos medidos y los recursos utilizados; identificar además el fallo y la salida de recuperación en la simulación de Lombeida.
+\newpage
+\section*{Grupo 2 (LMRT): RPC, gRPC y RMI}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+Evaluador & \Evaluador \\
+Grupo del evaluador & \GrupoEvaluador: \TemaEvaluador \\
+Equipo evaluado & Grupo 2 (LMRT) \\
+Integrantes & Mera, Loor, Reinoso y Toaquiza \\
+Temas & T1 -- RPC; T2 -- gRPC; T3 -- RMI \\
+Fecha & 26 de noviembre de 2026 \\
+Horario y duración & 09:05 a 09:30 (25 minutos) \\
+\end{tabularx}
+
+\bloque{1. Observaciones registradas}
+\textbf{Toaquiza.} Explicó RPC. Al inicio habló con un volumen bajo y después repitió su intervención con un tono más alto. Desarrolló las diapositivas, los diagramas y la aplicación de la tecnología en su proyecto. El caso práctico permitió comprender la relación con el tema, aunque no explicó las funciones utilizadas en el código.
+
+\textbf{Mera.} Explicó gRPC mostrando código y comentando varias de sus secciones, sin abarcarlo por completo. La ejecución de la práctica fue comprensible y estuvo vinculada con su proyecto. Utilizó diagramas de arquitectura para representar el recorrido de la práctica y facilitar el seguimiento de su funcionamiento.
+
+\textbf{Reinoso.} Explicó RMI mediante figuras y diagramas en las diapositivas. Detalló esos apoyos visuales y mostró código, relacionando su funcionamiento con la práctica presentada.
+
+\textbf{Loor.} Su intervención quedó para la siguiente clase. En esta sesión se registraron las exposiciones de Toaquiza, Mera y Reinoso.
+
+\textbf{Fuentes.} Observé referencias visibles en el material de la exposición.
+
+\bloque{2. Evidencia disponible}
+Conservo la captura original de mis apuntes del grupo en \texttt{hojas\_campo/captura\_LMRT.png}. Para esta valoración utilizo mis observaciones y el horario de la sesión.
+
+La valoración comprende lo observado en esta sesión. La intervención de Loor en una clase posterior no se incluye en esta cuenta. El registro no contiene mediciones de rendimiento, números de diapositiva ni preguntas y respuestas técnicas.
+
+\newpage
+\bloque{3. Valoración por dimensión}
+{\small Los niveles se sustentan en mis apuntes y en las referencias que observé. Un aspecto no documentado no se presenta como un hecho observado.}
+
+\begingroup\small\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.05cm}>{\raggedright\arraybackslash}p{1.55cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Dimensión / peso} & \shortstack[l]{\textbf{Nivel}\\\textbf{0--4}} & \textbf{Evidencia y justificación} \\
+\midrule
+D1. Cumplimiento / 10 & 2 & Toaquiza, Mera y Reinoso desarrollaron RPC, gRPC y RMI con diapositivas, diagramas y código. Loor no expuso en esta sesión. Se reconoce cobertura parcial; el registro no acredita comparación y recomendación explícitas. \\[2pt]
+D2. Fundamentación / 20 & 2 & Toaquiza relacionó RPC con su proyecto; Mera explicó secciones del código y su arquitectura; Reinoso desarrolló la teoría con figuras y diagramas. El registro respalda explicación conceptual, pero no identifica cinco conceptos explicados con precisión y contrastados con fuentes oficiales. \\[2pt]
+D3. Desarrollo técnico / 15 & 2 & El grupo explicó con claridad el funcionamiento de las prácticas mediante código y diagramas, pero la demostración tuvo menor desarrollo. No documenté procesos separados, un fallo provocado ni una comparación con tres criterios medibles. \\[2pt]
+D4. Análisis / 20 & 2 & Toaquiza y Mera relacionaron las tecnologías con sus proyectos; Reinoso conectó el código con la práctica. Hay aplicación contextual, pero no se registran condiciones para elegir o descartar cada tecnología, dos razones concretas ni limitaciones desarrolladas. \\[2pt]
+D5. Comunicación / 25 & 2 & Toaquiza corrigió el volumen bajo al repetir su intervención. Mera y Reinoso utilizaron diagramas para apoyar la explicación. Expusieron tres de cuatro integrantes, entre 09:05 y 09:30. No se acredita respuesta técnica ni cumplimiento del tiempo objetivo T. \\[2pt]
+D6. Fuentes / 10 & 3 & Observé referencias visibles en el material. Esto respalda el uso de fuentes, sin acreditar la atribución de cada dato o figura, el carácter primario o indexado de todas ellas ni el formato IEEE completo. \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\bloque{4. Nota sugerida y cuenta}
+\begingroup\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\[
+N=\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times 0{,}1
+\]
+\[
+\begin{aligned}
+N&=\frac{10(2)+20(2)+15(2)+20(2)+25(2)+10(3)}{4}\times 0{,}1\\
+ &=\frac{20+40+30+40+50+30}{4}\times 0{,}1
+ =\frac{210}{4}\times 0{,}1=5{,}25\approx\boxed{5{,}3/10}.
+\end{aligned}
+\]
+\endgroup
+La nota sugerida corresponde a esta sesión y constituye un insumo para la evaluación del docente.
+
+\bloque{5. Fortaleza y mejora}
+\textbf{Fortaleza.} La explicación del funcionamiento de RPC, gRPC y RMI fue clara y detallada. Los diagramas y el recorrido del código me ayudaron a comprender cómo se relacionaban las partes de las prácticas.
+
+\textbf{Mejora accionable.} Recomiendo al grupo reforzar la demostración práctica: ejecutar un caso completo para cada tecnología, mostrar las entradas y salidas y relacionar cada resultado con el código y el diagrama. La explicación del funcionamiento fue clara, pero la demostración tuvo menor desarrollo.
+
+
 \bloque{6. Declaración de uso de inteligencia artificial}
 Usé Codex para corregir la gramática de mis notas y ordenarlas según el formato dado, además para estructurar el LaTeX. Revisé cada afirmación con mis notas propias.
 \end{document}
+
+
+
 
 
 
