@@ -1,0 +1,115 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=2cm]{geometry}
+\usepackage{array,tabularx,booktabs}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\definecolor{tinta}{HTML}{19384B}
+\definecolor{gris}{HTML}{596773}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small ISR-701 · Aplicaciones Distribuidas}
+\fancyhead[R]{\small GA-EXP-02}
+\fancyfoot[L]{\small Nixon A. Piguave Montaño}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{14pt}
+\newcommand{\bloque}[1]{\par\vspace{5pt}{\large\bfseries\color{tinta}#1}\par\vspace{2pt}}
+% Identificación de la sesión y valoración sustentada en los apuntes.
+\newcommand{\Evaluador}{Nixon Antonio Piguave Montaño}
+\newcommand{\GrupoEvaluador}{Grupo 5 (MPSZ)}
+\newcommand{\TemaEvaluador}{Mensajería -- PUB/SUB (MQTT, JMS y otro)}
+\newcommand{\EquipoEvaluado}{GGHL}
+\newcommand{\TemaEvaluado}{T7 -- Computación paralela}
+\newcommand{\FechaSesion}{26 de noviembre de 2026}
+\newcommand{\HoraInicio}{08:30}
+\newcommand{\HoraFin}{09:00}
+\newcommand{\Duracion}{30 minutos}
+\newcommand{\Duno}{3}
+\newcommand{\Ddos}{2}
+\newcommand{\Dtres}{2}
+\newcommand{\Dcuatro}{2}
+\newcommand{\Dcinco}{2}
+\newcommand{\Dseis}{3}
+\hypersetup{pdftitle={Coevaluación GGHL - Primer avance},pdfauthor={Nixon Antonio Piguave Montaño}}
+\begin{document}
+{\LARGE\bfseries\color{tinta} Coevaluación de exposiciones}\par
+{\large Primer avance · SPA 2026--2027}\par
+\section*{Equipo GGHL: T7 -- Computación paralela}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+Evaluador & \Evaluador \\
+Grupo del evaluador & \GrupoEvaluador: \TemaEvaluador \\
+Equipo evaluado & \EquipoEvaluado \\
+Tema & \TemaEvaluado \\
+Fecha & \FechaSesion \\
+Horario y duración & \HoraInicio{} a \HoraFin{} (\Duracion) \\
+\end{tabularx}
+
+\bloque{1. Observaciones registradas}
+\textbf{Giraldo.} Explicó con Apache Spark las formas secuencial y paralela, la gestión de recursos y los resultados de particiones. Utilizó su proyecto de revisión técnica vehicular (RTV): mostró la instalación y sus requisitos y recorrió paso a paso la estructura de un código en Java. La simulación relacionó la cantidad de vehículos con el tiempo de procesamiento y se observaron diferencias entre los procesamientos. Los apuntes no incluyen los valores de esos tiempos.
+
+\textbf{García Roger.} Explicó CAP y el teorema que los apuntes denominan «PACEL», en relación con su proyecto de disponibilidad de laboratorios. Mostró en diapositivas su práctica sobre consultas de laboratorio y la incorporación de réplicas según la carga del sistema. También explicó el uso de PostgreSQL para evitar el solapamiento. No se registró la formulación exacta de los conceptos ni una salida de ejecución de esta parte.
+
+\textbf{Lombeida.} Explicó la tolerancia a fallos y sus tipos mediante un proyecto con un script en Python. Presentó una simulación de las formas secuencial, paralela y con recuperación, vinculándolas con la explicación teórica. Los apuntes no especifican el fallo aplicado, los procesos ejecutados ni el resultado concreto de la recuperación.
+
+\textbf{Bibliografía.} El equipo presentó siete referencias con DOI y URL.
+
+\bloque{2. Evidencia disponible}
+Las observaciones sobre Giraldo, García Roger y Lombeida proceden de la captura de apuntes incluida en \texttt{hojas\_campo/}. La observación sobre la bibliografía recoge la confirmación complementaria del evaluador sobre la bibliografía. No se registraron números de diapositiva, minutos exactos ni preguntas y respuestas.
+
+El soporte conservado es un apunte digital. Las valoraciones siguientes se basan en ese registro, en la observación complementaria sobre las referencias y en el horario de la sesión.
+
+\newpage
+\enlargethispage{\baselineskip}
+\bloque{3. Valoración por dimensión}
+{\small Se asignan niveles según las intervenciones de Giraldo, García Roger y Lombeida y la bibliografía presentada. Cuando un aspecto no está registrado, no se lo da por demostrado ni se afirma que el equipo lo haya omitido.}
+
+\begingroup\small\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.05cm}>{\raggedright\arraybackslash}p{1.55cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Dimensión / peso} & \shortstack[l]{\textbf{Nivel}\\\textbf{0--4}} & \textbf{Evidencia y justificación} \\
+\midrule
+D1. Cumplimiento / 10 & \Duno & Giraldo y Lombeida explicaron conceptos y presentaron prácticas con Java y Python. Giraldo comparó procesamientos por su tiempo. Se reconoce una cobertura amplia; el registro no permite acreditar una recomendación explícita ni todas las condiciones del nivel 4. \\[2pt]
+D2. Fundamentación / 20 & \Ddos & Las intervenciones de Giraldo, García Roger y Lombeida abarcaron ejecución secuencial y paralela, recursos, particiones, CAP, réplicas y tolerancia a fallos. Se acredita tratamiento conceptual, pero no la precisión de cinco explicaciones contrastadas con fuentes oficiales; por ello se asigna un nivel intermedio. \\[2pt]
+D3. Desarrollo técnico / 15 & \Dtres & Giraldo presentó instalación, requisitos, código Java y tiempos en RTV; Lombeida, un script Python con recuperación. Hay desarrollo práctico, pero el registro no acredita procesos distintos, un fallo identificado ni tres criterios medibles de comparación. \\[2pt]
+D4. Análisis / 20 & \Dcuatro & Giraldo aplicó el procesamiento a vehículos y García Roger relacionó las réplicas con la carga de laboratorios. Hay conexión con casos concretos; no se documenta un análisis completo de cuándo usar y cuándo evitar la tecnología, con razones y limitaciones. \\[2pt]
+D5. Comunicación / 25 & \Dcinco & Se identifican tres intervenciones con contenidos diferenciados y una duración de 30 minutos. Se reconoce esa organización. El registro no acredita lectura, legibilidad, participación de la totalidad, una respuesta técnica ni el ajuste al tiempo objetivo T. \\[2pt]
+D6. Fuentes / 10 & \Dseis & Se presentaron siete referencias con DOI y URL, lo que respalda la presencia de bibliografía identificable. No se asigna 4 porque el registro no verifica la fuente visible de cada dato o figura, el tipo de fuentes ni el formato IEEE completo. \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\bloque{4. Nota sugerida y cuenta}
+\begingroup\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\[
+N=\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times 0{,}1
+\]
+\[
+\begin{aligned}
+N&=\frac{10(3)+20(2)+15(2)+20(2)+25(2)+10(3)}{4}\times 0{,}1\\
+ &=\frac{30+40+30+40+50+30}{4}\times 0{,}1
+ =\frac{220}{4}\times 0{,}1=\boxed{5{,}5/10}.
+\end{aligned}
+\]
+\endgroup
+La nota sugerida expresa el alcance de la evidencia registrada y constituye un insumo para la evaluación del docente.
+
+\bloque{5. Fortaleza y mejora}
+\textbf{Fortaleza.} La exposición vinculó las explicaciones con proyectos concretos: RTV en Java, disponibilidad de laboratorios y una simulación de recuperación en Python. Conviene mantener esa conexión entre explicación y práctica en futuras exposiciones.
+
+\textbf{Mejora accionable.} Para hacer verificable la comparación mostrada por Giraldo, presentar una tabla con la misma cantidad de vehículos para ambos procesamientos, los tiempos medidos y los recursos utilizados; identificar además el fallo y la salida de recuperación en la simulación de Lombeida.
+\bloque{6. Declaración de uso de inteligencia artificial}
+Usé Codex para corregir la gramática de mis notas y ordenarlas según el formato dado, además para estructurar el LaTeX. Revisé cada afirmación con mis notas propias.
+\end{document}
+
+
+
+
+
+
