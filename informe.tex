@@ -37,10 +37,10 @@
 \newcommand{\Dcuatro}{2}
 \newcommand{\Dcinco}{2}
 \newcommand{\Dseis}{3}
-\hypersetup{pdftitle={Coevaluación GGHL y LMRT},pdfauthor={Nixon Antonio Piguave Montaño}}
+\hypersetup{pdftitle={Coevaluaciones del 26 de noviembre y 3 de diciembre de 2026},pdfauthor={Nixon Antonio Piguave Montaño}}
 \begin{document}
 {\LARGE\bfseries\color{tinta} Coevaluación de exposiciones}\par
-{\large Sesión del 26 de noviembre de 2026 · SPA 2026--2027}\par
+{\large Sesiones del 26-11-2026 y 03-12-2026 · SPA 2026--2027}\par
 \section*{Equipo GGHL: T7 -- Computación paralela}
 \begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
 Evaluador & \Evaluador \\
@@ -172,9 +172,198 @@ La nota sugerida corresponde a esta sesión y constituye un insumo para la evalu
 \textbf{Mejora accionable.} Recomiendo al grupo reforzar la demostración práctica: ejecutar un caso completo para cada tecnología, mostrar las entradas y salidas y relacionar cada resultado con el código y el diagrama. La explicación del funcionamiento fue clara, pero la demostración tuvo menor desarrollo.
 
 
+\newpage
+\section*{Grupo CCEG: servicios web SOAP y REST}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+Evaluador & \Evaluador \\
+Grupo del evaluador & \GrupoEvaluador \\
+Equipo evaluado & CCEG \\
+Integrantes registrados & García Kevin, Joseph Calderón, Emanuel Juliana y Coronel \\
+Tema & T6 -- Servicios y microservicios SOAP/REST \\
+Fecha & 3 de diciembre de 2026 \\
+Horario y duración & 07:40 a 08:00 aproximadamente (unos 20 minutos) \\
+\end{tabularx}
+
+\bloque{1. Observaciones registradas}
+\textbf{García Kevin.} Explicó mediante un diagrama el flujo de su práctica sobre el proyecto de revisión técnica vehicular (RTV). Implementó la práctica en el proyecto, planteó casos hipotéticos y mostró sus resultados utilizando los estados del turno. Anoté su comparación de SOAP como más estricto que REST en la comunicación, sin registrar el criterio técnico concreto de esa afirmación.
+
+\textbf{Calderón.} Presentó una verificación con SOAP y explicó su flujo mediante un diagrama. Utilizó una diapositiva para tratar XML y después pasó al código de su proyecto. Explicó las partes clave, una consulta y la función que la utilizaba; ejecutó la práctica y mostró el resultado. Al final comentó qué pasaría ante una demora o caída del servidor; no anoté una caída provocada durante esta ejecución.
+
+\textbf{Emanuel Juliana.} Explicó una validación SOAP de reservas del proyecto CLAB. El gráfico representó la preparación de una reserva, su envío al cliente SOAP y la validación posterior. Presentó un caso hipotético, mostró código y explicó de manera general algunas de sus partes. Antes de ejecutar, enseñó la petición que enviaría; después explicó los resultados obtenidos.
+
+\textbf{Coronel.} No expuso en esta sesión.
+
+\textbf{Fuentes.} Observé referencias bibliográficas en el material presentado.
+
+\bloque{2. Evidencia disponible}
+Conservo mis apuntes originales en \texttt{hojas\_campo/captura\_CCEG.png}. En ellos registré las consultas, peticiones y resultados descritos, sin anotar sus valores exactos, minutos o números de diapositiva. El horario de este grupo es aproximado.
+
+\newpage
+\bloque{3. Valoración por dimensión}
+{\small Asigno los niveles con base en mis observaciones. Distingo una explicación de un fallo de una demostración de ese fallo.}\par
+\begingroup\small\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.05cm}>{\raggedright\arraybackslash}p{1.55cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Dimensión / peso} & \shortstack[l]{\textbf{Nivel}\\\textbf{0--4}} & \textbf{Evidencia y justificación} \\
+\midrule
+D1. Cumplimiento / 10 & 3 & García, Calderón y Emanuel Juliana combinaron diagramas, código y ejecución en RTV y CLAB. García comparó SOAP y REST. No registré una recomendación completa; por ello no acredito todos los componentes del nivel 4. \\[2pt]
+D2. Fundamentación / 20 & 2 & Calderón trató XML, consultas y verificación SOAP; Emanuel Juliana explicó preparación, envío y validación de reservas. Hay explicación conceptual, pero mis notas no acreditan cinco conceptos contrastados con documentación oficial ni precisan el alcance de la comparación SOAP/REST. \\[2pt]
+D3. Desarrollo técnico / 15 & 3 & Observé ejecuciones sobre proyectos, una consulta con resultado y una petición SOAP mostrada antes de enviarla. Calderón explicó una posible caída, pero no registré ese fallo ejecutado ni una comparación de alternativas con tres criterios medibles. \\[2pt]
+D4. Análisis / 20 & 3 & García utilizó estados del turno para probar situaciones; Calderón abordó demoras y caída del servidor; Emanuel Juliana planteó validación de reservas. Reconozco análisis de escenarios, sin registrar dos razones completas para elegir o descartar cada alternativa. \\[2pt]
+D5. Comunicación / 25 & 2 & Identifiqué tres intervenciones apoyadas en diagramas y explicación de resultados. Coronel no expuso. La duración fue de unos 20 minutos; no anoté el tiempo objetivo T ni una pregunta técnica con respuesta. \\[2pt]
+D6. Fuentes / 10 & 3 & Observé referencias bibliográficas. No registré sus datos completos ni verifiqué la fuente visible de cada dato o figura, la naturaleza de todas las fuentes y el formato IEEE; por eso no asigno 4. \\
+\bottomrule
+\end{tabularx}\endgroup
+
+\bloque{4. Nota sugerida y cuenta}
+\begingroup\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\[
+N=\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times0{,}1
+\]
+\[
+\begin{aligned}
+N&=\frac{10(3)+20(2)+15(3)+20(3)+25(2)+10(3)}{4}\times0{,}1\\
+ &=\frac{30+40+45+60+50+30}{4}\times0{,}1
+ =\frac{255}{4}\times0{,}1=6{,}375\approx\boxed{6{,}4/10}.
+\end{aligned}
+\]
+\endgroup
+
+\bloque{5. Fortaleza y mejora}
+\textbf{Fortaleza.} Pude seguir el recorrido desde el diagrama hasta la ejecución: Calderón relacionó la consulta con su función y Emanuel Juliana mostró la petición antes de explicar el resultado. Recomiendo conservar esa secuencia en las demostraciones.
+
+\textbf{Mejora accionable.} Recomiendo demostrar la demora o caída del servidor que se comentó y mostrar la respuesta del sistema. Para sostener la comparación SOAP/REST, ejecutar un caso equivalente con ambas alternativas y registrar tres criterios medibles, como tiempo de respuesta, tamaño de mensajes y número de solicitudes. Distribuir también una parte de la exposición a cada integrante.
+
+
+\newpage
+\section*{Grupo EJPZ: TCP, UDP y WebSockets}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+Evaluador & \Evaluador \\
+Grupo del evaluador & \GrupoEvaluador \\
+Equipo evaluado & EJPZ \\
+Integrantes registrados & Kenny España, Jaramillo Jeremy, Zambrano Heiner y Paca \\
+Tema & T4 -- Sockets TCP/UDP y WebSockets \\
+Proyecto & JobFinder \\
+Fecha & 3 de diciembre de 2026 \\
+Horario y duración & 08:00 a 08:50 (50 minutos) \\
+\end{tabularx}
+
+\bloque{1. Observaciones registradas}
+\textbf{España.} Introdujo estadísticas de inserción laboral relacionadas con JobFinder. Comparó TCP y UDP mediante gráficos de comunicación cliente-servidor. En el gráfico de UDP anoté solicitudes del cliente sin una respuesta representada; no registré la explicación exacta de ese punto. Explicó de forma general los archivos del código WebSocket, ejecutó la práctica y detalló sus resultados de manera comprensible.
+
+\textbf{Jaramillo.} Explicó la comunicación entre frontend y backend con un diagrama de arquitectura. Presentó su propuesta y contrastó REST síncrono con WebSocket. Ejecutó en el proyecto un caso de aceptación de una petición de empleo, explicó el código y mostró situaciones que podían ocurrir durante ese flujo.
+
+\textbf{Zambrano.} Abordó la transparencia de distribución, CAP y el término que anoté como «PACEL», relacionándolos con la prioridad de consistencia del proyecto. Mostró ambos servicios en ejecución mediante una terminal y demostró un posible fallo del sistema junto con su manejo.
+
+\textbf{Paca.} Explicó la tolerancia a fallos, el intercambio que llamó «ping pong» y un sondeo TCP activo. En la práctica mostró una caída del servidor, reintentos de conexión y el estado del socket en tiempo real. Desarrolló casos hipotéticos y luego comparó ventajas y desventajas; señaló como limitación el consumo de RAM al mantener TCP abierto y cerró con una conclusión.
+
+\textbf{Fuentes.} Observé referencias bibliográficas en el material presentado.
+
+\bloque{2. Evidencia disponible}
+Conservo mis apuntes en \texttt{hojas\_campo/captura\_EJPZ.png}. Registré el manejo del fallo y los reintentos, sin sus tiempos o valores numéricos. La ausencia de una respuesta dibujada en un gráfico no me permite atribuir por sí sola una afirmación general sobre UDP.
+
+\newpage
+\bloque{3. Valoración por dimensión}
+{\small Valoro las explicaciones y ejecuciones que registré, sin completar formulaciones técnicas que no anoté literalmente.}\par
+\begingroup\small\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.05cm}>{\raggedright\arraybackslash}p{1.55cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Dimensión / peso} & \shortstack[l]{\textbf{Nivel}\\\textbf{0--4}} & \textbf{Evidencia y justificación} \\
+\midrule
+D1. Cumplimiento / 10 & 3 & España comparó TCP/UDP; Jaramillo contrastó REST y WebSocket; Zambrano y Paca mostraron manejo de fallos en JobFinder. Se cubrieron conceptos, prácticas y comparación, sin una recomendación completa de elección o descarte registrada. \\[2pt]
+D2. Fundamentación / 20 & 2 & Anoté comunicación cliente-servidor, arquitectura, transparencia, consistencia, sondeo y reintentos. No registré cinco explicaciones verificadas contra fuentes oficiales. La formulación exacta del gráfico UDP y del término «PACEL» tampoco quedó documentada para contrastarla. \\[2pt]
+D3. Desarrollo técnico / 15 & 3 & Jaramillo ejecutó la aceptación de una petición de empleo; Zambrano mostró dos servicios activos; Paca demostró caída, reconexión y estado del socket. Hay fallo observable, pero no registré comparación de alternativas con tres criterios medibles. \\[2pt]
+D4. Análisis / 20 & 3 & Zambrano vinculó el diseño con la consistencia y Paca relacionó la recuperación con una caída de servidor. También señaló consumo de RAM como limitación. No registré dos razones completas de cuándo usar y cuándo evitar la tecnología. \\[2pt]
+D5. Comunicación / 25 & 3 & Expusieron los cuatro integrantes. Los diagramas de España y Jaramillo y los resultados de la práctica facilitaron seguir el funcionamiento. La sesión duró 50 minutos; no anoté el tiempo objetivo T ni una pregunta técnica con su respuesta. \\[2pt]
+D6. Fuentes / 10 & 3 & Observé referencias bibliográficas. No registré el detalle necesario para verificar atribución en cada dato o figura, carácter primario o indexado de todas las fuentes y formato IEEE completo; no se acredita el nivel 4. \\
+\bottomrule
+\end{tabularx}\endgroup
+
+\bloque{4. Nota sugerida y cuenta}
+\begingroup\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\[
+N=\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times0{,}1
+\]
+\[
+\begin{aligned}
+N&=\frac{10(3)+20(2)+15(3)+20(3)+25(3)+10(3)}{4}\times0{,}1\\
+ &=\frac{30+40+45+60+75+30}{4}\times0{,}1
+ =\frac{280}{4}\times0{,}1=\boxed{7{,}0/10}.
+\end{aligned}
+\]
+\endgroup
+
+\bloque{5. Fortaleza y mejora}
+\textbf{Fortaleza.} La demostración de Paca hizo visible el comportamiento del sistema durante una caída: pude seguir los reintentos y el estado del socket en tiempo real. Conviene mantener ese vínculo entre fallo, respuesta y recuperación.
+
+\textbf{Mejora accionable.} Recomiendo medir el tiempo de reconexión, los intentos realizados y la memoria utilizada durante la misma prueba de caída. Comparar esos resultados entre las alternativas y cerrar con una recomendación para un caso concreto haría más verificable el análisis.
+
+
+\newpage
+\section*{Grupo 2 (LMRT): complemento de Byron Loor}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+Evaluador & \Evaluador \\
+Grupo del evaluador & \GrupoEvaluador \\
+Equipo evaluado & Grupo 2 (LMRT) \\
+Integrante observado & Byron Loor \\
+Tema de esta intervención & Llamadas bloqueantes y no bloqueantes \\
+Vinculación & Complemento de la exposición de RPC, gRPC y RMI del 26-11-2026 \\
+Fecha & 3 de diciembre de 2026 \\
+Horario y duración & 09:30 a 09:40 (10 minutos) \\
+\end{tabularx}
+
+\bloque{1. Observaciones registradas}
+\textbf{Loor.} Explicó las llamadas bloqueantes y no bloqueantes. Utilizó un gráfico para representar el flujo entre el cliente y los servicios A y B. Antes de ejecutar, explicó la práctica y planteó un caso hipotético. Después mostró la ejecución y sus resultados, comentando cada uno de ellos.
+
+\textbf{Fuentes.} Observé referencias bibliográficas en el material presentado.
+
+\bloque{2. Evidencia disponible}
+Conservo mis apuntes en \texttt{hojas\_campo/captura\_Loor.png}. Registré la secuencia de explicación, ejecución y resultados, sin anotar salidas textuales, mediciones o una pregunta técnica con respuesta.
+
+Esta sección corresponde a la intervención que había quedado para otra clase. Valoro los diez minutos de Byron Loor y mantengo como registro de la sesión anterior lo observado el 26 de noviembre. La cuenta siguiente no reemplaza ni promedia automáticamente la nota sugerida de aquella sesión.
+
+\newpage
+\bloque{3. Valoración por dimensión}
+{\small Los niveles corresponden al alcance de esta intervención complementaria, sin atribuirle lo expuesto antes por sus compañeros.}\par
+\begingroup\small\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.05cm}>{\raggedright\arraybackslash}p{1.55cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Dimensión / peso} & \shortstack[l]{\textbf{Nivel}\\\textbf{0--4}} & \textbf{Evidencia y justificación} \\
+\midrule
+D1. Cumplimiento / 10 & 2 & Loor combinó explicación, gráfico cliente--servicios A/B y práctica con resultados. Cubrió el tema de su intervención, pero no registré una comparación desarrollada ni una recomendación que acrediten todos los componentes de la guía. \\[2pt]
+D2. Fundamentación / 20 & 2 & Explicó llamadas bloqueantes y no bloqueantes y representó el flujo con dos servicios. Mis notas no identifican cinco conceptos explicados en detalle y contrastados con fuentes oficiales; asigno un nivel intermedio al respaldo conceptual registrado. \\[2pt]
+D3. Desarrollo técnico / 15 & 2 & Explicó un caso antes de ejecutar y después comentó los resultados. No registré procesos distintos, un fallo provocado ni una comparación entre alternativas con tres criterios medibles; la evidencia acredita una práctica de alcance parcial. \\[2pt]
+D4. Análisis / 20 & 2 & El caso hipotético permitió relacionar el flujo del cliente con los servicios A y B. No anoté condiciones de uso y descarte de cada alternativa, dos razones ligadas al caso ni un desarrollo de limitaciones. \\[2pt]
+D5. Comunicación / 25 & 3 & Siguió una secuencia de explicación previa, ejecución y comentario de resultados. Completó su intervención entre 09:30 y 09:40. No anoté lectura, legibilidad, tiempo objetivo T ni una pregunta técnica con respuesta para acreditar el nivel 4. \\[2pt]
+D6. Fuentes / 10 & 3 & Observé referencias bibliográficas. No documenté sus datos completos ni la fuente de cada dato o figura, la naturaleza de todas las fuentes y el formato IEEE; por ello no asigno el nivel 4. \\
+\bottomrule
+\end{tabularx}\endgroup
+
+\bloque{4. Nota sugerida y cuenta}
+\begingroup\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\[
+N=\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times0{,}1
+\]
+\[
+\begin{aligned}
+N&=\frac{10(2)+20(2)+15(2)+20(2)+25(3)+10(3)}{4}\times0{,}1\\
+ &=\frac{20+40+30+40+75+30}{4}\times0{,}1
+ =\frac{235}{4}\times0{,}1=5{,}875\approx\boxed{5{,}9/10}.
+\end{aligned}
+\]
+\endgroup
+
+\bloque{5. Fortaleza y mejora}
+\textbf{Fortaleza.} La explicación previa del flujo entre el cliente y los servicios A y B me permitió seguir la práctica y relacionar cada resultado con el caso planteado. Recomiendo mantener esa secuencia al presentar nuevos escenarios.
+
+\textbf{Mejora accionable.} Recomiendo ejecutar el mismo caso con llamadas bloqueantes y no bloqueantes y mostrar qué hace el cliente mientras espera cada resultado. Registrar tiempos, tareas completadas y recursos utilizados permitiría comparar las alternativas y justificar cuándo conviene cada una.
+
+
 \bloque{6. Declaración de uso de inteligencia artificial}
 Usé Codex para corregir la gramática de mis notas y ordenarlas según el formato dado, además para estructurar el LaTeX. Revisé cada afirmación con mis notas propias.
 \end{document}
+
+
 
 
 
